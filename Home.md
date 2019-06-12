@@ -1,3 +1,3 @@
 Welcome to the helpYourself wiki!
 
-The main idea of this repository is to incorporate specific items that help you achieve a specific task. I encountered certain problems during my personal projects and felt that other people like myself would find themselves in very same situation. If you ever wish to contribute please go ahead by all means. Also if there is a better to accomplish the tasks which I have put put forth in this repository do let me know.
+The main idea of this repository is to incorporate specific items that help you achieve a specific task. I encountered certain problems during my personal projects and felt that other people like myself would find themselves in very same situation. If you ever wish to contribute please go ahead by all means. Also, if there is a better way to accomplish the tasks which I have put put forth in this repository do let me know.
